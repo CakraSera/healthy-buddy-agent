@@ -1,0 +1,10 @@
+allowBuilds:
+  '@prisma/engines': true
+  esbuild: true
+  prisma: true
+  protobufjs: false
+packages:
+  - "apps/**"
+  - "packages/**"
+
+minimumReleaseAge: 0
